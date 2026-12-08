@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Informasi lengkap kebudayaan Indonesia meliputi tarian tradisional, upacara adat, dan tradisi etnik.">
+    <title>Kebudayaan Indonesia - Indonesian Tourism</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,600;6..72,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body onload="jalankanHalaman('kebudayaan')">
+
+    <!-- HEADER & NAVIGASI -->
+    <div id="mainHeader">
+        <div class="container nav-bar">
+            <div class="brand">
+                <a href="index.html">Indonesian Tourism</a>
+                <span>Pesona Alam &amp; Budaya Nusantara</span>
+            </div>
+            <button type="button" class="menu-toggle" onclick="toggleMenu()">&#9776; Menu</button>
+            <ul id="navMenu" class="nav-menu">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="kebudayaan.html" class="active">Kebudayaan</a></li>
+                <li><a href="wisata.html">Tempat Wisata</a></li>
+                <li><a href="hotel.html">Daftar Hotel</a></li>
+                <li><a href="transaksi.html">Transaksi</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- MASTHEAD HALAMAN -->
+    <div class="masthead">
+        <div class="container">
+            <span class="eyebrow">Bagian 01 / Kebudayaan</span>
+            <h1>Kebudayaan &amp; Tradisi Etnik Indonesia</h1>
+            <p>Keberagaman tarian daerah, upacara sakral, dan warisan leluhur dari Sabang sampai Merauke.</p>
+        </div>
+    </div>
+
+    <!-- DAFTAR KARTU KEBUDAYAAN (Di-render via Array & For Loop) -->
+    <div class="section">
+        <div class="container">
+            <div class="section-head">
+                <h2>Ragam Pesona Budaya</h2>
+                <p>Arahkan kursor pada kartu (event <em>onmouseover</em>) untuk melihat sorotan interaktif.</p>
+            </div>
+            <div id="daftarBudaya" class="grid"></div>
+        </div>
+    </div>
+
+    <!-- INFORMASI TAMBAHAN MENGGUNAKAN LIST & DEFINITION LIST (Pertemuan VI) -->
+    <div class="section bg-alt">
+        <div class="container grid-2">
+            <div class="box">
+                <span class="eyebrow">Panduan Pengunjung</span>
+                <h3 style="font-family: var(--font-serif); font-size: 22px; margin-bottom: 12px;">Etika Wisata Budaya di Indonesia</h3>
+                <ol style="padding-left: 20px; font-size: 14px; color: var(--muted);">
+                    <li>Mengenakan pakaian sopan atau kain sarung saat memasuki kawasan pura dan candi.</li>
+                    <li>Meminta izin kepada tetua atau pemandu lokal sebelum memotret jalannya upacara adat.</li>
+                    <li>Menjaga kebersihan serta tidak menyentuh benda pusaka atau sesaji ritual.</li>
+                    <li>Mendukung pengrajin lokal dengan membeli produk asli seperti kain batik tulis dan tenun ikat.</li>
+                </ol>
+            </div>
+
+            <div class="box">
+                <span class="eyebrow">Kamus Singkat</span>
+                <h3 style="font-family: var(--font-serif); font-size: 22px; margin-bottom: 12px;">Glosarium Warisan Nusantara</h3>
+                <dl style="font-size: 14px;">
+                    <dt><strong>Bhinneka Tunggal Ika</strong></dt>
+                    <dd style="margin-bottom: 12px; color: var(--muted);">Semboyan bangsa Indonesia yang berarti berbeda-beda tetapi tetap satu kesatuan.</dd>
+                    <dt><strong>Subak &amp; Gotong Royong</strong></dt>
+                    <dd style="color: var(--muted);">Falsafah kerja sama masyarakat tradisional dalam menjaga harmoni antara manusia, alam, dan Sang Pencipta.</dd>
+                </dl>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        <div class="container footer-row">
+            <div><strong>Project Studi Kasus Pemrograman Web 1 &mdash; Indonesian Tourism</strong></div>
+            <div>&copy; 2026 Teknik Informatika Universitas Pamulang</div>
+        </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

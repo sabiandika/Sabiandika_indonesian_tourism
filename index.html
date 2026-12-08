@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Meta Tag Sesuai Pertemuan II -->
+    <meta name="author" content="Kelompok Sabiandika - Universitas Pamulang">
+    <meta name="keywords" content="indonesian tourism, wisata indonesia, budaya nusantara, hotel indonesia">
+    <meta name="description" content="Portal informasi kebudayaan, destinasi wisata terbaik, hotel favorit, dan reservasi wisata Indonesia.">
+    <title>Indonesian Tourism - Pesona Budaya & Wisata Nusantara</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,600;6..72,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Linking CSS Eksternal (Pertemuan XI) -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<!-- Event onload: Menjalankan fungsi saat halaman selesai dimuat (Pertemuan XV) -->
+<body onload="jalankanHalaman('beranda')">
+
+    <!-- HEADER & MENU NAVIGASI ANTAR HALAMAN (Pertemuan V & XIII) -->
+    <div id="mainHeader">
+        <div class="container nav-bar">
+            <div class="brand">
+                <a href="index.html">Indonesian Tourism</a>
+                <span>Pesona Alam &amp; Budaya Nusantara</span>
+            </div>
+            <button type="button" class="menu-toggle" onclick="toggleMenu()">&#9776; Menu</button>
+            <ul id="navMenu" class="nav-menu">
+                <li><a href="index.html" class="active">Beranda</a></li>
+                <li><a href="kebudayaan.html">Kebudayaan</a></li>
+                <li><a href="wisata.html">Tempat Wisata</a></li>
+                <li><a href="hotel.html">Daftar Hotel</a></li>
+                <li><a href="transaksi.html">Transaksi</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- HERO SPLIT EDITORIAL (TANPA GRADIEN, GAMBAR JELAS) -->
+    <div class="hero-split">
+        <div class="container hero-grid">
+            <div class="hero-copy">
+                <span class="eyebrow">Eksplorasi Nusantara &bull; Edisi 2026</span>
+                <h1>Wonderful Indonesian Tourism</h1>
+                <p>Jelajahi kekayaan tradisi etnik, bentang alam kepulauan, dan akomodasi terbaik Indonesia dengan informasi tarif transparan dalam Rupiah maupun Dolar AS.</p>
+                <div class="btn-group">
+                    <a href="transaksi.html" class="btn btn-primary">Reservasi Paket</a>
+                    <a href="wisata.html" class="btn btn-secondary">Jelajahi Destinasi</a>
+                </div>
+                <div class="hero-stats">
+                    <div><strong>4</strong><span>Destinasi Ikonik</span></div>
+                    <div><strong>3</strong><span>Warisan Budaya</span></div>
+                    <div><strong>IDR &amp; USD</strong><span>Kalkulasi Otomatis</span></div>
+                </div>
+            </div>
+
+            <div class="hero-frame">
+                <img src="images/hero-indonesia.jpg" alt="Gunung Bromo dan Gunung Semeru saat matahari terbit" title="Gunung Bromo, Jawa Timur">
+                <div class="hero-caption">
+                    <span>Taman Nasional Bromo Tengger Semeru</span>
+                    <span>Jawa Timur, Indonesia</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SEKILAS KEBUDAYAAN (GRID 3 KOLOM EDITORIAL) -->
+    <div class="section">
+        <div class="container">
+            <div class="section-head">
+                <div>
+                    <span class="eyebrow">Bagian 01</span>
+                    <h2>Keistimewaan Budaya Nusantara</h2>
+                </div>
+                <p>Warisan tarian daerah, upacara adat sakral, dan seni kerajinan etnik yang hidup hingga kini.</p>
+            </div>
+            <div id="previewBudaya" class="grid"></div>
+            <div style="margin-top: 24px;">
+                <a href="kebudayaan.html" class="btn btn-secondary">Selengkapnya tentang Budaya &raquo;</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- SEKILAS TEMPAT WISATA (GRID SPLIT HORIZONTAL) -->
+    <div class="section bg-alt">
+        <div class="container">
+            <div class="section-head">
+                <div>
+                    <span class="eyebrow">Bagian 02</span>
+                    <h2>Destinasi Wisata Unggulan</h2>
+                </div>
+                <p>Setiap paket menampilkan tarif dalam Rupiah (IDR) dan konversi Dolar AS (USD) untuk wisatawan mancanegara.</p>
+            </div>
+            <div id="previewWisata" class="grid grid-split"></div>
+            <div style="margin-top: 24px;">
+                <a href="wisata.html" class="btn btn-secondary">Lihat Semua Destinasi &raquo;</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER & KELOMPOK PROJECT -->
+    <div class="footer">
+        <div class="container footer-row">
+            <div>
+                <strong>Project Studi Kasus Pemrograman Web 1 &mdash; Indonesian Tourism</strong><br>
+                Kelompok: 1. Sabiandika | 2. Anggota 2 | 3. Anggota 3
+            </div>
+            <div>
+                Email: <a href="mailto:info@indonesiantourism.id">info@indonesiantourism.id</a> &bull; &copy; 2026 Teknik Informatika UNPAM
+            </div>
+        </div>
+    </div>
+
+    <!-- Memanggil Modul JavaScript Eksternal (Pertemuan XIV) -->
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
